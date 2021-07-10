@@ -1,4 +1,4 @@
-## Listagem das seções disponíveis para concessão de acesso de usuário, a partir [deste model]()
+Listagem das seções disponíveis para concessão de acesso de usuário, a partir [deste model](https://github.com/GrupoBRA/Gir-Doc/wiki/SystemModel).
 
 ### GET /v1/system/
 
