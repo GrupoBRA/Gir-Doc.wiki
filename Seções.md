@@ -1,7 +1,4 @@
-Listagem das seções disponíveis para concessão de acesso de usuário
-## Listagem das seções disponíveis para concessão de acesso de usuário
-
-END-POINT ESTÁTICO
+## Listagem das seções disponíveis para concessão de acesso de usuário, a partir [deste model]()
 
 ### GET /v1/system/
 
