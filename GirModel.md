@@ -15,9 +15,9 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   "history": [
     {
       "numero": "001/2020",
-      "lotacao_id": "{snowflake-id}",
-      "pf_id": "{snowflake-id}",
-      "servidor_id": "{snowflake-id}",
+      "lotacao_id": "{snowflake-id}", //nullable
+      "pf_id": "{snowflake-id}", //nullable
+      "servidor_id": "{snowflake-id}", //nullable
       "segurados": 10,
       "mes": 1,
       "ano": 2020,
