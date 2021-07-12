@@ -8,16 +8,16 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   "uupfid": "66eda041f016cc30f4987170ff0f9d",
   "data_hora": "2018-03-30T00:00:00.000Z",
   "parcelamento": {
-    "gir_origem": "{snowflake-id}", // null
-    "valor_quitado_origem": 0, // null
-    "parte_quitada_origem": "P" // Enum: Patronal|Segurado|Aporte or null
+    "gir_origem": "{snowflake-id}", // nullable
+    "valor_quitado_origem": 0, // nullable
+    "parte_quitada_origem": "P" // Enum: Patronal|Segurado|Aporte / nullable
   },
   "history": [
     {
       "numero": "001/2020",
-      "lotacao_id": "{snowflake-id}", //nullable
+      "lotacao_id": "{snowflake-id}", // nullable
       "pf_id": "{snowflake-id}", //nullable
-      "servidor_id": "{snowflake-id}", //nullable
+      "servidor_id": "{snowflake-id}", // nullable
       "segurados": 10,
       "mes": 1,
       "ano": 2020,
