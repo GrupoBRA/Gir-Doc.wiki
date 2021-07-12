@@ -17,3 +17,10 @@
  * [Remove Usuário da Entidade](https://github.com/GrupoBRA/Gir-Doc/wiki/Configura%C3%A7%C3%B5es#del-v1settingentityaccessuupfid)
 
 ## Guias de Recolhimento
+
+# Models
+
+ * [EntityModel](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityModel)
+ * [EntityParmsModel](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityParamsModel)
+ * [GirModel](https://github.com/GrupoBRA/Gir-Doc/wiki/GirModel)
+
