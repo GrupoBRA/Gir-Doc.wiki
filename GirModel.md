@@ -8,9 +8,9 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   "uupfid": "66eda041f016cc30f4987170ff0f9d",
   "data_hora": "2018-03-30T00:00:00.000Z",
   "parcelamento": {
-    "gir_origem": "{snowflake-id}",
-    "valor_quitado_origem": 0,
-    "parte_quitada_origem": "Patronal|Segurado|Aporte"
+    "gir_origem": "{snowflake-id}", // null
+    "valor_quitado_origem": 0, // null
+    "parte_quitada_origem": "P" // Enum: Patronal|Segurado|Aporte or null
   },
   "history": [
     {
@@ -23,15 +23,15 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
       "ano": 2020,
       "data_emissao": "2020-01-01",
       "data_vencimento": "2020-01-10",
-      "valor_contribuicao_patronal": 24200,
-      "valor_contribuicao_segurado": 12100,
+      "valor_contribuicao_patronal": 24200.00,
+      "valor_contribuicao_segurado": 12100.00,
       "valor_aporte": 0,
-      "valor_folha_base": 110000,
-      "valor_folha_bruta": 110000,
-      "valor_custo_suplementar": 0,
-      "valor_juros": 0,
-      "valor_multas": 0,
-      "valor_restituicoes": 0
+      "valor_folha_base": 110000.00,
+      "valor_folha_bruta": 110000,00,
+      "valor_custo_suplementar": 0.00,
+      "valor_juros": 0.00,
+      "valor_multas": 0.00,
+      "valor_restituicoes": 0.00
     }
   ],
   "observacoes": [
