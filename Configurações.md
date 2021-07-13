@@ -49,7 +49,7 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": {
+    "GirAPI": {
       "created": {
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "data_hora": "2018-03-30T00:00:00.000Z"
@@ -219,7 +219,7 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": [
+    "GirAPI": [
       {
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "super_user": true,
@@ -339,7 +339,7 @@ Resposta:
 {
   "success": true,
   "data": {
-    "ProcessosAPI": {
+    "GirAPI": {
       "created": {
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "data_hora": "2018-03-30T00:00:00.000Z"
@@ -348,7 +348,7 @@ Resposta:
         "uupfid": "66eda041f016cc30f4987170ff0f9d",
         "admin": false,
         "sections": {
-          "processos": {
+          "gir": {
             "access_level": {
               "value": "read|write",
               "updated": {
