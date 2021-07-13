@@ -72,7 +72,7 @@ Resposta:
           "uupfid": "66eda041f016cc30f4987170ff0f9d",
           "super_user": true,
           "sections": {
-            "processo": {
+            "gir": {
               "value": "read|write",
               "updated": {
                 "uupfid": "66eda041f016cc30f4987170ff0f9d",
