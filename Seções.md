@@ -17,6 +17,11 @@ Listagem das seções disponíveis para concessão de acesso de usuário, a part
           "id": "relatorios",
           "name": "Relatório de Guias",
           "descricao": "Emissão de relatórios sobre as Guias de Recolhimento"
+        },
+        {
+          "id": "entity_params",
+          "name": "Parâmetros da Entidade sobre GIRs",
+          "descricao": "Gestão dos parâmetros gerais de relativos à emissão de GIRs nesta Entidade"
         }
       ]
     }
