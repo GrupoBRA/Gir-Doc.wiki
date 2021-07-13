@@ -9,9 +9,9 @@ Collection utilizada para armazenar os dados de configurações de Guias de Reco
   "history": [
     {
       "dia_vencimento_mensal": 1,
-      "tipo_vencimento": "Corrente|Subsequente",
+      "tipo_vencimento": "C|S",  // Corrente|Subsequente
       "percentual_juros": 0.00,
-      "tipo_calculo_juros": "Mes|dia(Pro-rata)",
+      "tipo_calculo_juros": "M|D", // por Mes|por dia(Pró-rata)
       "percentual_multa": 0.00,
       "legislacao_juros": "Lei Municipal 001/2020",
       "legislacao_multa": "Lei Municipal 001/2020",
