@@ -16,6 +16,12 @@
  * [Alterar permissão do Usuário](https://github.com/GrupoBRA/Gir-Doc/wiki/Configura%C3%A7%C3%B5es#patch-v1settingentityaccessuupfid)
  * [Remove Usuário da Entidade](https://github.com/GrupoBRA/Gir-Doc/wiki/Configura%C3%A7%C3%B5es#del-v1settingentityaccessuupfid)
 
+## Parâmetros Gerais(EntityParams)
+
+- [Inserir](https://github.com/GrupoBRA/Gir-Doc/wiki/Par%C3%A2metros-Gerais-da-Entidade#post-v1settingentityparams)
+- [Listar](https://github.com/GrupoBRA/Gir-Doc/wiki/Par%C3%A2metros-Gerais-da-Entidade#get-v1settingentityparams)
+- [Alterar](https://github.com/GrupoBRA/Gir-Doc/wiki/Par%C3%A2metros-Gerais-da-Entidade#patch-v1settingentityparams)
+
 ## Guias de Recolhimento
 
 # Models
