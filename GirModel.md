@@ -10,7 +10,7 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   "parcelamento": {
     "gir_origem": "{snowflake-id}", // nullable
     "valor_quitado_origem": 0, // nullable
-    "parte_quitada_origem": "P" // Enum: Patronal|Segurado|Aporte / nullable
+    "parte_quitada_origem": "P|S|A" // Enum: Patronal|Segurado|Aporte / nullable
   },
   "history": [
     {
@@ -43,7 +43,7 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   ],
   "situacao": [
     {
-      "situcao": "Aberta|Quitada|Parcial",
+      "situcao": "A|Q|P", // Enum: Aberta|Quitada|Parcial
       "uupfid": "{snowflake_id}",
       "daa_hora": "2020-01-01 00:00:00"
     }
