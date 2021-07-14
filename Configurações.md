@@ -320,15 +320,12 @@ Resposta:
 
 Lista os dados da entidade para todos os usuários, independente do nível de permissão
 
-1. Checar se o usuário possui permissão para esta operação de acordo estas [instruções](https://github.com/GrupoBRA/Gir-Doc/wiki/Permiss%C3%B5es).
 
-    * _Caso não possua, retornar status code 401;_*
-
-2. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
+1. Verificar se existe na collection "entity" um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
   
     * _Não existindo, retornar status code 404;_
   
-3. Listar os dados do documento localizado no passo 1 conforme o exemplo abaixo. No caso do array access, listar apenas o ojeto section correspondente ao "uupfid" do token do usuário e deste listar somente as "sections" para as quais o "uupfid" propietário esteja com status ativo. Caso o "uupfid" não esteja presente no array "access" ou não possua nenhuma "section" ativa, listar um objeto vazio na posição "section" e property "admin", contendo esta informação.
+2. Listar os dados do documento localizado no passo 1 conforme o exemplo abaixo. No caso do array access, listar apenas o ojeto section correspondente ao "uupfid" do token do usuário e deste listar somente as "sections" para as quais o "uupfid" propietário esteja com status ativo. Caso o "uupfid" não esteja presente no array "access" ou não possua nenhuma "section" ativa, listar um objeto vazio na posição "section" e property "admin", contendo esta informação.
 
 Header:
 > Authorizarion: Bearer {JWT}
