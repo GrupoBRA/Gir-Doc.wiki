@@ -27,7 +27,7 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
       "valor_contribuicao_segurado": 12100.00,
       "valor_aporte": 0,
       "valor_folha_base": 110000.00,
-      "valor_folha_bruta": 110000,00,
+      "valor_folha_bruta": 110000.00,
       "valor_custo_suplementar": 0.00,
       "valor_juros": 0.00,
       "valor_multas": 0.00,
