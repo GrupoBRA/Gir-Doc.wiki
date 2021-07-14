@@ -1,0 +1,331 @@
+### POST /v1/gir/
+
+End-point para criação de um novo reigsotro de GIR
+> section_id: gir | access_level: write
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se já existe uma GIR o com o mesmo número informado para entidade do usuário, caso exista, retornar status-code 409;
+- Validar o input ou retornar status-code 406;
+- Inserir o documento conforme o modelo [Gir](https://github.com/GrupoBRA/Gir-Doc/wiki/GirModel), com situação "A"(Aberta).
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+  * Todos os campos da seção 'Body' devem estar presentes no payload;
+  * Somente os seguintes campos pode ser informados com valor null:
+     * "lotacao_id"
+     * "pf_id"
+     * "servidor_id"
+  * No entanto, os campos "pf_id" e "servidor_id" devem ser informados em conjunto com valor null para ambos ou string para ambos;
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+
+```Javascript
+{
+  "numero": "001",
+  "lotacao_id": "{snowflake-id}", // nullable
+  "pf_id": "{snowflake-id}", //nullable
+  "servidor_id": "{snowflake-id}", // nullable
+  "segurados": 10,
+  "mes": 1,
+  "ano": 2020,
+  "data_emissao": "2020-01-01",
+  "data_vencimento": "2020-01-10",
+  "valor_contribuicao_patronal": 24200.00,
+  "valor_contribuicao_segurado": 12100.00,
+  "valor_aporte": 0,
+  "valor_folha_base": 110000.00,
+  "valor_folha_bruta": 110000,00,
+  "valor_custo_suplementar": 0.00,
+  "valor_juros": 0.00,
+  "valor_multas": 0.00,
+  "valor_restituicoes": 0.00
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "gir_id": "{snowflake-id}"
+    }
+  }
+}
+```
+
+Status-codes:
+> 201 | 401 | 403 | 404 | 406 | 409
+
+
+### POST /v1/gir/busca/{offset}/{limit}/
+
+End-point para listagem e pesquisa de forma paginada dos registro de GIRs
+> section_id: gir | access_level: read
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Recuperar todos os registros de GIR da entidade com status ativo, conforme o Token do usuário e parâmetros de busca:
+   * Entidade - "oeid"
+   * Lotaão da GIR - "lotacao_id"
+   * Número da  GIR - "numero"
+   * pf_id vinculado à GIR - "pf_id"
+- Verificar se existe ao menos 1(um) registro de GIR a ser listado, senão retornar status-code 404;
+- Retornar os resultados encontrados de acordo com o modelo abaixo;
+
+Header:
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {SHA1-Payload}
+
+Body:
+```Javascript
+/** 
+	Todos os campos são opcionais, mas devem ser informados null ou vazios, quando o usuário ignorá-los.
+*/
+
+{
+  "oeid": "{15-byte-hex}",
+  "lotacao_id": "{snowflake_id}",
+  "numero": "001",
+  "pf_id": "{snowflake_id}",
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "resultads": [
+        {
+          "gir_id": "{snowflake_id}",
+          "oeid": "{15-byte-hex}",
+          "pf_id": "{snowflake_id}",
+          "servidor_id": "{snowflake_id}",
+          "numero": "001/2020",
+          "mes": 1,
+          "ano": 2020,
+          "situacao": "A",
+          "uupfid": "{snowflake_id}",
+          "data_hora": "2018-03-30T00:00:00.000Z"
+        }
+      ],
+      "total": 10,
+      "next": false
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404 |
+
+
+### GET /v1/gir/{gir_id}/
+
+End-point para listagem de um registro específico de GIR
+> section_id: gir | access_level: read
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 404;
+- Retornar os dados conforme o modelo abaixo:
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "numero": "001/2020",
+      "lotacao_id": "{snowflake-id}",
+      "pf_id": null,
+      "servidor_id": null,
+      "segurados": 10,
+      "mes": 1,
+      "ano": 2020,
+      "data_emissao": "2020-01-01",
+      "data_vencimento": "2020-01-10",
+      "valor_contribuicao_patronal": 24200.00,
+      "valor_contribuicao_segurado": 12100.00,
+      "valor_aporte": 0,
+      "valor_folha_base": 110000.00,
+      "valor_folha_bruta": 110000.00,
+      "valor_custo_suplementar": 0.00,
+      "valor_juros": 0.00,
+      "valor_multas": 0.00,
+      "valor_restituicoes": 0.00,
+      "observacoes": "{multi-line-text}",
+      "situacao": "A",
+      "parcelamento": {
+        "gir_origem": "{snowflake-id}",
+        "valor_quitado_origem": 0.00,
+        "parte_quitada_origem": "P"
+      },
+      "uupfid": "{snowflake-id}",
+      "data_hora": "2020-01-10 10:00:00"
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404 |
+
+
+### PATCH /v1/gir/{gir_id}/
+
+End-point para alteração de um reigistro de GIR
+> section_id: gir | access_level: write
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
+- Validar o input ou retornar status-code 406;
+- Atualizar o documento na collection GIR, conforme o payload;
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+  * Todos os campos da seção 'Body' devem estar presentes no payload;
+  * Somente os seguintes campos pode ser informados com valor null:
+     * "lotacao_id"
+     * "pf_id"
+     * "servidor_id"
+  * No entanto, os campos "pf_id" e "servidor_id" devem ser informados em conjunto com valor null para ambos ou string para ambos;
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+
+```Javascript
+{
+  "numero": "001",
+  "lotacao_id": "{snowflake-id}", // nullable
+  "pf_id": "{snowflake-id}", //nullable
+  "servidor_id": "{snowflake-id}", // nullable
+  "segurados": 10,
+  "mes": 1,
+  "ano": 2020,
+  "data_emissao": "2020-01-01",
+  "data_vencimento": "2020-01-10",
+  "valor_contribuicao_patronal": 24200.00,
+  "valor_contribuicao_segurado": 12100.00,
+  "valor_aporte": 0,
+  "valor_folha_base": 110000.00,
+  "valor_folha_bruta": 110000,00,
+  "valor_custo_suplementar": 0.00,
+  "valor_juros": 0.00,
+  "valor_multas": 0.00,
+  "valor_restituicoes": 0.00
+}
+```
+
+Resposta:
+(empty)
+
+Status-codes: 
+> 200 | 401 | 403 | 404 | 405 | 406 | 409
+
+
+### PATCH /v1/gir/{gir_id}/observacao/
+
+End-point para alterar os dados do campo observacao de um reigistro de GIR
+> section_id: gir | access_level: write
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
+- Validar o input ou retornar status-code 406;
+- Adicionar mais um objeto no array "observacoes" contendo o texto informado pelo usuário, juntamento com o seu "uupfid" e data/hora de inserção;
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+  * O Campo "observacoes" deve conter uma string com 0(ZERO) caracteres ou mais;
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+
+```Javascript
+{
+  "observacoes": "{multi-line-text|empty-string}"
+}
+```
+
+Resposta:
+(empty)
+
+Status-codes:
+> 200 | 401 | 403 | 404 | 405 | 406 | 409
+
+
+### GET /v1/gir/{gir_id}/emitir/tipo/{tipo}/
+
+End-point para impressão dos dados de um reigistro de GIR
+> section_id: gir | access_level: read
+ 
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 404;
+- Gerar um arquivo PDF contendo os dados da GIR, conforme o [tipo de emissão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR) informado na url, enviar para S3 como arquivo temporário e retornar a url para download;
+
+Header:
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "url_arquivo": "{url-s3-temp-file}"
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404 | 406 | 409
+
+
+### POST /v1/gir/{gir_id}/calcular/
+
+End-point para impressão dos dados de um reigistro de GIR
+> section_id: gir | access_level: read
+
+
+> 200 | 401 | 403 | 404 | 406 | 409
+
+
+
+### PATCH /v1/gir/{gir_id}/situacao/
+
+End-point para alterar a situação de um reigistro de GIR
+> section_id: gir | access_level: write
+
+
+> 200 | 401 | 403 | 404 | 406 | 409
+
+
+
+### DEL /v1/gir/{gir_id}/
+
+End-point para desativar um reigistro de GIR
+> section_id: gir | access_level: write
+
+
+> 204 | 401 | 403 | 404 | 406 | 409
+
