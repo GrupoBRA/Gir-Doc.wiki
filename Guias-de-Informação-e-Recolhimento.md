@@ -11,6 +11,7 @@ End-point para criação de um novo reigsotro de GIR
 Header:
 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Validação do body:
@@ -80,12 +81,13 @@ End-point para listagem e pesquisa de forma paginada dos registro de GIRs
 
 Header:
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Body:
 ```Javascript
 /** 
-	Todos os campos são opcionais, mas devem ser informados null ou vazios, quando o usuário ignorá-los.
+   Todos os campos são opcionais, mas devem ser informados null ou vazios, quando o usuário ignorá-los.
 */
 
 {
@@ -194,6 +196,7 @@ End-point para alteração de um reigistro de GIR
 Header:
 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Validação do body:
@@ -251,6 +254,7 @@ End-point para alterar os dados do campo observacao de um reigistro de GIR
 Header:
 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Validação do body:
@@ -317,6 +321,7 @@ End-point para alterar a situação de um reigistro de GIR
 Header:
 
 > Authorizarion: Bearer {JWT}
+
 > Content-Checksum: {SHA1-Payload}
 
 Validação do body:
