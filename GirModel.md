@@ -31,7 +31,8 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
       "valor_custo_suplementar": 0.00,
       "valor_juros": 0.00,
       "valor_multas": 0.00,
-      "valor_restituicoes": 0.00
+      "valor_restituicoes": 0.00,
+      "valor_pago": 0.00
     }
   ],
   "observacoes": [
