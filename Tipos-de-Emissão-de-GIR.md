@@ -20,3 +20,7 @@ Deve conter somente os valores de contribuição Patronal + Custo Suplementar + 
 
 Deve conter somente os valores de Aporte
    * valor_aporte
+
+
+# GIR Anotada
+![gir_annotations.png](https://storage3.onyxerp.com.br/gir_annotations.png?q=10)
