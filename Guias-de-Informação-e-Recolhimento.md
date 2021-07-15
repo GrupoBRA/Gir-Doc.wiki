@@ -246,7 +246,7 @@ End-point para alterar os dados do campo observacao de um reigistro de GIR
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
 - Validar o input ou retornar status-code 406;
-- Adicionar mais um objeto no array "observacoes" contendo o texto informado pelo usuário, juntamento com o seu "uupfid" e data/hora de inserção;
+- Adicionar mais um objeto no array "observacoes" contendo o texto informado pelo usuário, juntamente com o seu "uupfid" e data/hora de inserção;
 
 Header:
 
@@ -280,7 +280,7 @@ End-point para impressão dos dados de um reigistro de GIR
  
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 404;
-- Gerar um arquivo PDF contendo os dados da GIR, conforme o [tipo de emissão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR) informado na url, enviar para S3 como arquivo temporário e retornar a url para download;
+- Gerar um [arquivo PDF](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR#gir) contendo os dados da [GIR recalculada](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR), conforme o [tipo de emissão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR) informado na url, enviar para S3 como arquivo temporário e retornar a url para download;
 
 Header:
 > Authorizarion: Bearer {JWT}
@@ -301,22 +301,44 @@ Status-codes:
 > 200 | 401 | 403 | 404 | 406 | 409
 
 
-### POST /v1/gir/{gir_id}/calcular/
-
-End-point para impressão dos dados de um reigistro de GIR
-> section_id: gir | access_level: read
-
-
-> 200 | 401 | 403 | 404 | 406 | 409
-
-
-
 ### PATCH /v1/gir/{gir_id}/situacao/
 
 End-point para alterar a situação de um reigistro de GIR
 > section_id: gir | access_level: write
 
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
+- Validar o input ou retornar status-code 406;
+- Adicionar mais um objeto no array "situacao" contendo os dados informado pelo usuário, juntamente com o seu "uupfid" e data/hora de inserção;
+- Se a situação informada for 'P', isto indica que esta GIR foi paga 'parcialmente' e uma nova GIR deve ser gerada com o saldo remanescente deste, conforme descrito [nesta seção](https://github.com/GrupoBRA/Gir-Doc/wiki/Parcelamento-GIR).
 
+Header:
+
+> Authorizarion: Bearer {JWT}
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+  * O Campo "situacao" deve ser do tipo string(1);
+  * O campo 'valor_pago' é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo float(10,2);
+  * O campo 'parcela_quitacao' é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo string(1);
+
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+
+```Javascript
+{
+  "situacao": "A|Q|P",
+  "valor_pago": 1000.00,
+  "parcela_quitacao": "P|S|A"
+}
+```
+
+Resposta:
+(empty)
+
+Status-codes:
 > 200 | 401 | 403 | 404 | 406 | 409
 
 
@@ -326,6 +348,19 @@ End-point para alterar a situação de um reigistro de GIR
 End-point para desativar um reigistro de GIR
 > section_id: gir | access_level: write
 
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
+- Adicionar mais um objeto no array "status" com o valor 'false' para o campo 'active', juntamente com o "uupfid" do usuário e data/hora de inserção;
 
-> 204 | 401 | 403 | 404 | 406 | 409
+Header:
 
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+(empty)
+
+Status-codes:
+> 204 | 401 | 403 | 405 | 406 |
