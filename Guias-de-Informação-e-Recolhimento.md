@@ -333,7 +333,7 @@ Body:
 {
   "situacao": "A|Q|P",
   "valor_pago": 1000.00,
-  "parcela_quitacao": "P|S|A"
+  "parcela_quitacao": "P|S"
 }
 ```
 
