@@ -104,7 +104,7 @@ Resposta:
   "success": true,
   "data": {
     "GirAPI": {
-      "resultads": [
+      "resultados": [
         {
           "gir_id": "{snowflake_id}",
           "oeid": "{15-byte-hex}",
