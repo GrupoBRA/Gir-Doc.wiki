@@ -6,7 +6,7 @@ Listagem das seções disponíveis para concessão de acesso de usuário, a part
 {
   "success": true,
   "data": {
-    "ProcessosAPI": {
+    "GirAPI": {
       "sections": [
         {
           "id": "gir",
