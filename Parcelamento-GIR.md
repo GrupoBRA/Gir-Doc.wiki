@@ -24,7 +24,8 @@ Ao quitar somente a parcela patronal de uma GIR, uma nova GIR de parcelamento de
   "valor_pago": 0.00 , // nullable quando situacao not in ('Q', 'P')
 }
 //Observacao
-/** Mantém-se o conteúdo original adicionando o seguinte texto:
+/**
+Mantém-se o conteúdo original adicionando o seguinte texto:
 Valor remanescente de Parcelamento da GIR: 001/2021
 */
 ```
