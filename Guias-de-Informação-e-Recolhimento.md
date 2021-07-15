@@ -333,7 +333,7 @@ Body:
 {
   "situacao": "A|Q|P",
   "valor_pago": 1000.00,
-  "parcela_quitacao": "P|S"
+  "parcela_quitacao": "P|S|A"
 }
 ```
 
@@ -366,3 +366,53 @@ Resposta:
 
 Status-codes:
 > 204 | 401 | 403 | 405 | 406 |
+
+
+### GET /v1/gir/numero/
+
+Retorna e reserva o número disponível para criação do próximo registro de GIR
+> section_id: gir | access_level: write
+
+- Verificar se o usuário possui permissão para acessar este recurs, senão retornar status-code 401
+- Recuperar o próximo número de GIR para a entidade do usuário e reservar este número para que na próxima requisição a este end-point ele não esteja mais disponível.
+- Retornar os dados conforme o modelo abaixo:
+
+Header: 
+> Authorizarion: Bearer {JWT}
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "numero": "001"
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 
+
+
+### HEAD /v1/gir/numero/{numero}/disponibilidade/
+
+End-point para desativar um reigistro de GIR
+> section_id: gir | access_level: read
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Verificar a disponibilidade do número informado na URL, caso já esteja em uso, reotrnar status-code 409;
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+Body:
+(empty)
+
+Resposta:
+(empty)
+
+Status-codes:
+> 200 | 401 | 403 | 409 |
