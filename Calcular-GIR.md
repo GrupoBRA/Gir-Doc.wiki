@@ -10,7 +10,7 @@ Valores envolvidos:
 1. Soma-se os valores de Contribuião patronal e Custo sumplementar para obter o sub-total;
 2. Se a data de vencimento já tiver sido excedida:
    * calcula-se o valor da multa a partir do subtotal;
-   * calcula-se o valor dos [juros conforme a configuração da Entidade]() a partir do sub-total;
+   * calcula-se o valor dos [juros conforme a configuração da Entidade](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR#c%C3%A1lculo-de-juros) a partir do sub-total;
 3. O valor total da GIR é obtido com a soma dos valores da operações 1 e 2;
 
 Obs.: Os demais valores não envolvidos neste cálculo devem ser exibidos zerados na GIR.
@@ -26,7 +26,7 @@ Valores envolvidos:
 1. Obtem-se o valor de Contribuião do Segurado como sub-total;
 2. Se a data de vencimento já tiver sido excedida:
    * calcula-se o valor da multa a partir do subtotal;
-   * calcula-se o valor dos [juros conforme a configuração da Entidade]() a partir do sub-total;
+   * calcula-se o valor dos [juros conforme a configuração da Entidade](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR#c%C3%A1lculo-de-juros) a partir do sub-total;
 3. O valor total da GIR é obtido com a soma dos valores da operações 1 e 2;
 
 Obs.: Os demais valores não envolvidos neste cálculo devem ser exibidos zerados na GIR.
@@ -44,7 +44,7 @@ Valores envolvidos:
 1. Soma-se os valores de Contribuião patronal, Contribuição segurado e Custo sumplementar para obter o sub-total;
 2. Se a data de vencimento já tiver sido excedida:
    * calcula-se o valor da multa a partir do subtotal;
-   * calcula-se o valor dos [juros conforme a configuração da Entidade]() a partir do sub-total;
+   * calcula-se o valor dos [juros conforme a configuração da Entidade](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR#c%C3%A1lculo-de-juros) a partir do sub-total;
 3. O valor total da GIR é obtido com a soma dos valores da operações 1 e 2;
 
 Obs.: Os demais valores não envolvidos neste cálculo devem ser exibidos zerados na GIR.
