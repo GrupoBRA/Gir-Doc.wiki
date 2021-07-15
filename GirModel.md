@@ -10,7 +10,7 @@ Collection utilizada para armazenar os dados de uma Guia de Recolhimento
   "parcelamento": {
     "gir_origem": "{snowflake-id}", // nullable
     "valor_quitado_origem": 0, // nullable
-    "parte_quitada_origem": "P|S|A" // Enum: Patronal|Segurado|Aporte / nullable
+    "parte_quitada_origem": "P|S" // Enum: Patronal|Segurado
   },
   "history": [
     {
