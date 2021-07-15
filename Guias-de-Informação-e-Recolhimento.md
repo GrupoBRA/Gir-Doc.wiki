@@ -6,7 +6,7 @@ End-point para criação de um novo reigsotro de GIR
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Verificar se já existe uma GIR o com o mesmo número informado para entidade do usuário, caso exista, retornar status-code 409;
 - Validar o input ou retornar status-code 406;
-- Inserir o documento conforme o modelo [Gir](https://github.com/GrupoBRA/Gir-Doc/wiki/GirModel), com situação "A"(Aberta).
+- Inserir o documento conforme o modelo [GIR](https://github.com/GrupoBRA/Gir-Doc/wiki/GirModel), com situação "A"(Aberta).
 
 Header:
 
