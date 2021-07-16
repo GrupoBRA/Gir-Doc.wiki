@@ -97,7 +97,15 @@ Body:
   "oeid": "{15-byte-hex}",
   "lotacao_id": "{snowflake_id}",
   "numero": "001",
-  "ano_emissao": 2020,
+  "situacao": "Q",
+  "data_emissao": {
+    "inicio": "2020-01-01",
+    "fim": "2020-01-31",
+  },
+  "data_vencimento": {
+    "inicio": "2020-01-01",
+    "fim": "2020-01-31",
+  },
   "pf_id": "{snowflake_id}",
 }
 ```
