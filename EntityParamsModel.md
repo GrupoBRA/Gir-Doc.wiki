@@ -17,7 +17,9 @@ Collection utilizada para armazenar os dados de configurações de Guias de Reco
       "legislacao_multa": "Lei Municipal 001/2020",
       "banco": "077",
       "agencia": "0001",
-      "conta_corrente": "1535284-6"
+      "conta_corrente": "1535284-6",
+      "uupfid": "66eda041f016cc30f4987170ff0f9d",
+      "data_hora": "2018-03-30T00:00:00.000Z",
     }
   ]
 }
