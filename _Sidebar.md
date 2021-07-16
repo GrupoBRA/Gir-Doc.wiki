@@ -24,6 +24,17 @@
 
 ## Guias de Recolhimento
 
+- [Inserir](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#post-v1gir)
+- [Listar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girgir_id)
+- [Pesquisar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#post-v1girbuscaoffsetlimit)
+- [Alterar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_id)
+- [Remover](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#del-v1girgir_id)
+- [Próximo número](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girnumero)
+- [Verifica disponibilidade de número](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#head-v1girnumeronumerodisponibilidade)
+- [Adicionar observação](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_idobservacao)
+- [Emitir GIR](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girgir_idemitirtipotipo)
+- [Quitar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_idsituacao)
+
 # Models
 
  * [EntityModel](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityModel)
