@@ -24,16 +24,30 @@
 
 ## Guias de Recolhimento
 
+### Cadastro
+
 - [Inserir](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#post-v1gir)
 - [Listar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girgir_id)
 - [Pesquisar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#post-v1girbuscaoffsetlimit)
 - [Alterar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_id)
 - [Remover](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#del-v1girgir_id)
+
+### Numeração
+
 - [Próximo número](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girnumero)
 - [Verifica disponibilidade de número](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#head-v1girnumeronumerodisponibilidade)
+
+### Operações
 - [Adicionar observação](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_idobservacao)
 - [Emitir GIR](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#get-v1girgir_idemitirtipotipo)
 - [Quitar](https://github.com/GrupoBRA/Gir-Doc/wiki/Guias-de-Informa%C3%A7%C3%A3o-e-Recolhimento#patch-v1girgir_idsituacao)
+
+### Especificações
+
+- [Instruções de cálculo](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR)
+- [Tipos de emissão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR)
+- [Modelo de impressão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR#gir)
+- [Parcelamento](https://github.com/GrupoBRA/Gir-Doc/wiki/Parcelamento-GIR)
 
 # Models
 
