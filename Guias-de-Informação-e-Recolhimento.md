@@ -75,6 +75,7 @@ End-point para listagem e pesquisa de forma paginada dos registro de GIRs
    * Entidade - "oeid"
    * Lotaão da GIR - "lotacao_id"
    * Número da  GIR - "numero"
+   * Ano de emissão da GIR
    * pf_id vinculado à GIR - "pf_id"
 - Verificar se existe ao menos 1(um) registro de GIR a ser listado, senão retornar status-code 404;
 - Retornar os resultados encontrados de acordo com o modelo abaixo;
