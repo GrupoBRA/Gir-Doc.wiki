@@ -23,7 +23,7 @@ Header:
 
 Validação do body:
 
-  * 'idade_limite_pensao' e 'compulsoria_flexivel' sempre devem ser informados;
+  * 'dia_vencimento_mensal' e 'tipo_vencimento',  sempre devem ser informados;
 
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
@@ -69,7 +69,7 @@ Header:
 
 Validação do body:
 
-  * 'idade_limite_pensao' e 'compulsoria_flexivel' sempre devem ser informados;
+  * 'dia_vencimento_mensal' e 'tipo_vencimento',  sempre devem ser informados;
 
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
