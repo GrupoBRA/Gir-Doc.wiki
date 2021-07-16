@@ -95,7 +95,7 @@ Resposta:
 ### GET /v1/setting/entity/params/
 
 Lista os parâmetros para a Entidade
-> section_id: gir | access_level: read
+> section_id: entity_params | access_level: read
 
 1. Verificar se existe na collection ["entity_params"](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityParamsModel) um documento com as chaves "oid" e "oeid" equivalentes às presentes no token do usuário;
 
