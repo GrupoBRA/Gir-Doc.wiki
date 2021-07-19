@@ -177,6 +177,7 @@ Resposta:
       "valor_juros": 0.00,
       "valor_multas": 0.00,
       "valor_restituicoes": 0.00,
+      "valor_pago": 0.00  // ou null
       "observacoes": "{multi-line-text}",
       "situacao": "A",
       "parcelamento": {
