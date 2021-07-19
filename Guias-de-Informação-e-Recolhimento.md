@@ -73,7 +73,7 @@ End-point para listagem e pesquisa de forma paginada dos registro de GIRs
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Recuperar todos os registros de GIR da entidade com status ativo, conforme o Token do usuário e parâmetros de busca:
    * Entidade - "oeid"
-   * Lotaão da GIR - "lotacao_id"
+   * Lotação da GIR - "lotacao_id"
    * Número da  GIR - "numero"
    * Situação - situacao
    * Intervalo de Data de Emissão - data_emissao
@@ -99,12 +99,12 @@ Body:
   "numero": "001",
   "situacao": "Q",
   "data_emissao": {
-    "inicio": "2020-01-01",
-    "fim": "2020-01-31",
+    "start": "2020-01-01",
+    "end": "2020-01-31",
   },
   "data_vencimento": {
-    "inicio": "2020-01-01",
-    "fim": "2020-01-31",
+    "start": "2020-01-01",
+    "end": "2020-01-31",
   },
   "pf_id": "{snowflake_id}",
 }
