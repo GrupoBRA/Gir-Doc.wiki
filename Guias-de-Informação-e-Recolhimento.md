@@ -204,6 +204,7 @@ End-point para alteração de um reigistro de GIR
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 405;
 - Validar o input ou retornar status-code 406;
+- Verificar se já existe uma GIR o com o mesmo número informado para entidade do usuário, caso exista, retornar status-code 409;
 - Atualizar o documento na collection GIR, conforme o payload;
 
 Header:
