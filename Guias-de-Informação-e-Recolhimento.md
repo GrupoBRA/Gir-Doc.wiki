@@ -416,7 +416,7 @@ Status-codes:
 
 ### HEAD /v1/gir/numero/{numero}/disponibilidade/
 
-End-point para desativar um reigistro de GIR
+End-point para verificar a disponibilidade de um número
 > section_id: gir | access_level: read
 
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
