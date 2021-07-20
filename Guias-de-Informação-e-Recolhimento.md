@@ -120,6 +120,7 @@ Resposta:
         {
           "gir_id": "{snowflake_id}",
           "oeid": "{15-byte-hex}",
+          "lotacao_id": "{snowflake_id}",
           "pf_id": "{snowflake_id}",
           "servidor_id": "{snowflake_id}",
           "numero": "001/2020",
