@@ -55,4 +55,5 @@
  * [EntityParmsModel](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityParamsModel)
  * [GirModel](https://github.com/GrupoBRA/Gir-Doc/wiki/GirModel)
  * [SystemModel](https://github.com/GrupoBRA/Gir-Doc/wiki/SystemModel)
+ * [NextNumberModel](https://github.com/GrupoBRA/Gir-Doc/wiki/NextNumberModel)
 
