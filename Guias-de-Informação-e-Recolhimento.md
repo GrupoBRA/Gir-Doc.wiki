@@ -299,6 +299,7 @@ End-point para impressão dos dados de um reigistro de GIR
  
 - Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
 - Verificar se existe na collection gir um regitro para a id informada na url, senão retornar status-code 404;
+- Verificar se a GIR encontrada possui valores condizentes com o tipo informado na URL, senão retornar status-code 405;
 - Gerar um [arquivo PDF](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR#gir) contendo os dados da [GIR recalculada](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR), conforme o [tipo de emissão](https://github.com/GrupoBRA/Gir-Doc/wiki/Tipos-de-Emiss%C3%A3o-de-GIR) informado na url, enviar para S3 como arquivo temporário e retornar a url para download;
   * Ao recalcular a GIR em decorrência de juros e/ou multa, os valores devem ser atualizados no array 'history' contendo as informações do usuário que solicitou o recálculo;
   * Ao aplicar juros e/ou multa, a legalidade dos valores aplicados devem ser exibidas na seção observações, se estas informações estiverem inforados no [EntityParamsModel](https://github.com/GrupoBRA/Gir-Doc/wiki/EntityParamsModel) da Entidade.
