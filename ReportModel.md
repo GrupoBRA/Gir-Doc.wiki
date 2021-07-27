@@ -4,6 +4,7 @@ Collection utilizada para armazenar os registros de relatórios agendados pelos 
 {
   "_id": "5710203113542552427",
   "oid": "31eaa9725b433e348a387f897103dc",
+  "oeid": "cf689cf4d8a27c752348c2cbb16371",
   "uupfid": "5014908617876680755",
   "data_hora": "2021-07-27 18:54:15",
   "type": "gir-analitico",
@@ -26,7 +27,6 @@ Collection utilizada para armazenar os registros de relatórios agendados pelos 
     }
   ],
   "params": {
-    "oeid": "cf689cf4d8a27c752348c2cbb16371",
     "lotacao": [
       "{snowflake-id}"
     ],
