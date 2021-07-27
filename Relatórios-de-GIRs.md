@@ -152,3 +152,43 @@ Resposta:
 
 Status-codes:
 > 204 | 401 | 403 | 405 | 406 |
+
+
+# Layout do relatório
+
+### Cabeçalho do arquivo
+- Logomarca
+- Entidade
+
+### Tabela de dados
+- Cabeçado da tabela
+  * #
+  * Mes/Ano
+  * Vencimento
+  * Valor Patronal(+)
+  * Custo Sup.(+)
+  * Restituições(-)
+  * Valor Segurado(+)
+  * Valor Total(=)
+  * Valor Pago
+  * Data
+  * Saldo Devedor
+  * Situação
+
+### Resumo do Relatório(Última página)
+
+Somando os valores de todas as GIRs listadas na tabela de dados:
+- Total patronal
+- Total do Custo Suplementar
+- Restituições em favor do Patronal
+- Total Segurado
+- Total Geral
+- Total Pago
+- Total Saldo Devedor
+- Número de Registros
+
+
+### Filtros aplicados
+Exibir de forma compacta todos os filtros utilizados neste relatório, logo
+
+Conforme [este modelo](https://production-onxerp.s3.sa-east-1.amazonaws.com/documentacao/relatorio_analitico_gir.pdf) extraído do OnyxPrev.
