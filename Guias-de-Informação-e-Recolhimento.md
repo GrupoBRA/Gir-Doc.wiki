@@ -368,7 +368,7 @@ Status-codes:
 
 
 
-### DEL /v1/gir/{gir_id}/
+### DELETE /v1/gir/{gir_id}/
 
 End-point para desativar um reigistro de GIR
 > section_id: gir | access_level: write
