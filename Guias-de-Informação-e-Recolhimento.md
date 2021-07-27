@@ -342,8 +342,9 @@ Header:
 
 Validação do body:
   * O Campo "situacao" deve ser do tipo string(1);
-  * O campo 'valor_pago' é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo float(10,2);
-  * O campo 'parcela_quitacao' é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo string(1);
+  * O campo "data_pagamento" deve ser do tipo date;
+  * O campo "valor_pago" é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo float(10,2);
+  * O campo "parcela_quitacao" é obrigatório quando 'situacao' for 'Q' ou 'P' e deve ser do tipo string(1);
 
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
@@ -353,6 +354,7 @@ Body:
 ```Javascript
 {
   "situacao": "A|Q|P",
+  "data_pagamento": "2020-04-10",
   "valor_pago": 1000.00,
   "parcela_quitacao": "P|S"
 }
