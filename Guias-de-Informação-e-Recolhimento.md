@@ -94,6 +94,7 @@ Body:
 */
 
 {
+  "oeid": "{15-byte-hex}",
   "lotacao_id": "{snowflake_id}",
   "numero": "001",
   "situacao": "Q",
@@ -386,6 +387,56 @@ Resposta:
 
 Status-codes:
 > 204 | 401 | 403 | 405 | 406 |
+
+
+### POST /v1/gir/calcular/
+
+End-point para o cálculo parcial de uma GIR, com base nos inputs do usuário
+> section_id: gir | access_level: write
+
+- Verificar se o usuário possui permissão para acessar este recurso, senão retornar status-code 401;
+- Validar o input ou retornar status-code 406;
+- Retornar os dados do cálculo, conforme [estas instruções](https://github.com/GrupoBRA/Gir-Doc/wiki/Calcular-GIR), porém considerando apenas os dados do payload, sem inserir ou consultar dados no GirModel.
+
+Header:
+
+> Authorizarion: Bearer {JWT}
+
+> Content-Checksum: {SHA1-Payload}
+
+Validação do body:
+  * Todos os campos da seção 'Body' devem estar presentes no payload;
+Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
+
+
+Body:
+
+```Javascript
+{
+  "data_vencimento": "2020-01-10",
+  "valor_folha_base": 110000.00,
+  "valor_folha_bruta": 110000,00
+}
+```
+
+Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "valor_contribuicao_patronal": 24200.00,
+      "valor_contribuicao_segurado": 12100.00,
+      "valor_custo_suplementar": 750.00,
+      "valor_juros": 0.00,
+      "valor_multas": 0.00
+    }
+  }
+}
+```
+
+Status-codes:
+> 200 | 401 | 403 | 404 |
 
 
 ### GET /v1/gir/numero/
