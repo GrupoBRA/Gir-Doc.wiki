@@ -94,7 +94,6 @@ Body:
 */
 
 {
-  "oeid": "{15-byte-hex}",
   "lotacao_id": "{snowflake_id}",
   "numero": "001",
   "situacao": "Q",
