@@ -25,4 +25,4 @@ Deve conter somente os valores de Aporte
 # GIR
 ![gir_annotations.png](https://storage3.onyxerp.com.br/gir_annotations.png?q=10)
 
-[Modelo completo](https://production-onxerp.s3.sa-east-1.amazonaws.com/gir_14-07-2021-19_28_12.pdf)
+[Modelo completo](https://production-onxerp.s3.sa-east-1.amazonaws.com/documentacao/gir_14-07-2021-19_28_12.pdf)
