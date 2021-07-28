@@ -109,7 +109,6 @@ Resposta:
           }
         ],
         "params": {
-          "oeid": "cf689cf4d8a27c752348c2cbb16371",
           "lotacao": [
             "{snowflake-id}"
           ],
