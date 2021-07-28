@@ -85,7 +85,8 @@ Resposta:
 {
   "status": true,
   "data": {
-    "GirAPI": [
+    "GirAPI": { 
+      "resultados": [
       {
         "id": "5218650135974101770",
         "uupfid": "4799192428953130775",
@@ -131,7 +132,9 @@ Resposta:
           "gir_parcelamento": false
         }
       }
-    ]
+    ],
+    "total": 10,
+    "next": false
   }
 }
 ```
