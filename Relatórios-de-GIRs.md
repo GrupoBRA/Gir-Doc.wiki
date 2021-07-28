@@ -85,56 +85,57 @@ Resposta:
 {
   "status": true,
   "data": {
-    "GirAPI": { 
+    "GirAPI": {
       "resultados": [
-      {
-        "id": "5218650135974101770",
-        "uupfid": "4799192428953130775",
-        "type": "gir-analitico",
-        "promise": [
-          {
-            "status": "_done",
-            "datetime": "2019-09-18 14:01:36",
-            "file": {
-              "file_url_pdf": "{bitly-shortened-url}",
-              "file_url_original": "{s3-original-url}"
+        {
+          "id": "5218650135974101770",
+          "uupfid": "4799192428953130775",
+          "type": "gir-analitico",
+          "promise": [
+            {
+              "status": "_done",
+              "datetime": "2019-09-18 14:01:36",
+              "file": {
+                "file_url_pdf": "{bitly-shortened-url}",
+                "file_url_original": "{s3-original-url}"
+              }
+            },
+            {
+              "status": "_progress",
+              "datetime": "2019-09-18 13:50:03"
+            },
+            {
+              "status": "_created",
+              "datetime": "2019-09-18 13:46:15"
             }
-          },
-          {
-            "status": "_progress",
-            "datetime": "2019-09-18 13:50:03"
-          },
-          {
-            "status": "_created",
-            "datetime": "2019-09-18 13:46:15"
-          }
-        ],
-        "params": {
-          "lotacao": [
-            "{snowflake-id}"
           ],
-          "pf_id": "{snowflake-id}",
-          "data_emissao": {
-            "start": "{date}",
-            "end": "{date}"
-          },
-          "data_vencimento": {
-            "start": "{date}",
-            "end": "{date}"
-          },
-          "data_pagamento": {
-            "start": "{date}",
-            "end": "{date}"
-          },
-          "situacao": "A|P|Q",
-          "tipo_quitacao": "P|S",
-          "gir_aporte": false,
-          "gir_parcelamento": false
+          "params": {
+            "lotacao": [
+              "{snowflake-id}"
+            ],
+            "pf_id": "{snowflake-id}",
+            "data_emissao": {
+              "start": "{date}",
+              "end": "{date}"
+            },
+            "data_vencimento": {
+              "start": "{date}",
+              "end": "{date}"
+            },
+            "data_pagamento": {
+              "start": "{date}",
+              "end": "{date}"
+            },
+            "situacao": "A|P|Q",
+            "tipo_quitacao": "P|S",
+            "gir_aporte": false,
+            "gir_parcelamento": false
+          }
         }
-      }
-    ],
-    "total": 10,
-    "next": false
+      ],
+      "total": 10,
+      "next": false
+    }
   }
 }
 ```
