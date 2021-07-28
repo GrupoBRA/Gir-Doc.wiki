@@ -83,7 +83,7 @@ Resposta:
 
 ```Javascript
 {
-  "status": true,
+  "success": true,
   "data": {
     "GirAPI": {
       "resultados": [
