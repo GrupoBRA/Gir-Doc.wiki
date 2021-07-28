@@ -281,7 +281,7 @@ Body:
 
 ```Javascript
 {
-  "observacoes": "{multi-line-text|empty-string}"
+  "observacao": "{multi-line-text|empty-string}"
 }
 ```
 
