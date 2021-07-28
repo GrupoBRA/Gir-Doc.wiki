@@ -50,6 +50,16 @@ Payload:
 ```
 
 Resposta:
+```Javascript
+{
+  "success": true,
+  "data": {
+    "GirAPI": {
+      "report_id": "{snowflake-id}"
+    }
+  }
+}
+```
 
 Status-codes:
 > 201 | 401 | 403 |
