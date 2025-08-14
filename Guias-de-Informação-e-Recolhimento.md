@@ -415,6 +415,7 @@ Body:
 
 ```Javascript
 {
+  "lotacao_id": "6781625558810569381",
   "data_vencimento": "2020-01-10",
   "valor_folha_base": 110000.00,
   "valor_folha_bruta": 110000,00
