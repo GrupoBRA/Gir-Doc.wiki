@@ -407,7 +407,7 @@ Header:
 > Content-Checksum: {SHA1-Payload}
 
 Validação do body:
-  * Todos os campos da seção 'Body' devem estar presentes no payload;
+  * Todos os campos da seção 'Body' devem estar presentes no payload, exceto `lotacao_id` que é opcional;
 Caso alguma dessas condições não sejam satisfeitas, retornar status code 406;
 
 
